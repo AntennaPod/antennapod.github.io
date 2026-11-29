@@ -609,6 +609,16 @@ blockquote {
   }
 }
 
+.post-content .lead {
+  font-size: inherit;
+  font-weight: inherit;
+  background-color: rgba(var(--bs-primary-rgb), 0.08);
+  border-left: 4px solid var(--bs-primary);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
 .post-content + .row, .post-content p + .row {
   margin-top: 1.5rem;
 }
