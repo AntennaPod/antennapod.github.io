@@ -2,7 +2,7 @@
 title: "Goodbye side navigation (or, Why we're not changing things just for the sake of it)"
 excerpt: This week we launched AntennaPod 3.13 with a big change; bottom navigation enabled for everyone.
 date: "2026-11-29 20:00:00"
-image: "2026/goodbye-side-navigation.png"
+image: "2026/side-navigation.png"
 author: keunes
 layout: blog
 category: release
@@ -14,9 +14,17 @@ This week we launched AntennaPod 3.13 with a big change: bottom navigation enabl
 
 First of all: we're not changing what ain't broken. And we're not changing things just for the sake of it. But there are some legitimate questions to ask about this change. So let us try to answer them.
 
+{% include image.html
+   alt="AntennaPod with side navigation, next to AntennaPod with bottom navigation"
+   loc="/assets/images/blog/2026"
+   file="side-navigation.png"
+   max-width="75%"
+   class="w-100 d-block mx-auto"
+%}
+
 ## Why did you introduce bottom navigation in the first place?
 
-We didn't introduce it overnight - it's been under discussion since 2020. Back in the day, **smartphone screens started to get larger**. When holding the phone in one hand, it was no longer possible to reach key screens like Subscriptions or Queue.
+We didn't introduce it overnight - it's been under discussion since 2020. Back in the day, smartphone screens started to get larger. When holding the phone in one hand, it was no longer possible to reach key screens like Subscriptions or Queue.
 
 We got a request to keep the top items in the side navigation accessible… and not just that: [a user suggested to add a spacer at the top of the menu](https://forum.antennapod.org/t/add-spacer-on-top-of-the-hamburger-menu-for-easier-access/127). We had already tried, and found it ugly and a waste of screen real estate. Least worst alternative? Bottom navigation.
 
@@ -64,12 +72,12 @@ If you're reading this, you're probably in that last group. So far we've counted
 ## How can I now get to the subscriptions list quickly?!
 We've got a few options for you:
 
-* In the app settings, set the 'Default page' to Subscriptions. Now your list is just a few back taps or swipes away: it'll show before the app exits.
-* Give bottom navigation a try and put the Subscriptions screen at the center of it. Just tap the three dots and then 'Customize navigation' to adjust it to your liking.
-* Prefer the compact look of the side menu? On the Subscriptions screen, open the menu at the top, go to 'Number of columns' and choose 'List' to show your subscriptions as a list instead of a grid.
+* Go to `Settings` » `User interface` and set `Default page` to `Subscriptions`. Now your list is just a few back taps or swipes away: it'll show before the app exits.
+* Give bottom navigation a try and put the Subscriptions screen at the center of it. Just tap the three dots and then `Customize navigation` to adjust it to your liking.
+* Prefer the compact look of the side menu? On the Subscriptions screen, open the menu at the top, go to `Number of columns` and choose `List` to show your subscriptions as a list instead of a grid.
 
 ## For real, how do I turn this off?
-Go to AntennaPod settings > User interface, and switch off 'Bottom navigation'.
+Go to `Settings` » `User interface` and switch off `Bottom navigation`.
 
 But, honestly: just try it out for a week or two. Believe us when we say you'll get used to it in two weeks. We had the same.
 
