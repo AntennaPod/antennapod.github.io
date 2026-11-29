@@ -6,7 +6,7 @@ image: "2026/goodbye-side-navigation.png"
 author: keunes
 layout: blog
 category: release
-guid: 30d40ae9-4447-45ac-a14e-2824c96a2688
+guid: 01a2280e-9b57-7219-8162-bbaeb2f0f377
 ---
 
 {: .lead}
