@@ -13,6 +13,101 @@
         
         
         <item>
+            <title>Goodbye side navigation (or, Why we're not changing things just for the sake of it)</title>
+            <link>https://antennapod.org/blog/2026/11/goodbye-bottom-navigigation</link>
+            <guid isPermaLink="false">01a2280e-9b57-7219-8162-bbaeb2f0f377</guid>
+            
+            <description><![CDATA[
+                
+                <p>Published by <a href="https://github.com/keunes">Keunes</a></p>
+                <p class="lead">This week we launched AntennaPod 3.13 with a big change: bottom navigation enabled for everyone. Some users reached out to let us know that they don’t like us changing the UI.</p>
+
+<p>First of all: we’re not changing what ain’t broken. And we’re not changing things just for the sake of it. But there are some legitimate questions to ask about this change. So let us try to answer them.</p>
+
+<p><img src="https://antennapod.org/assets/images/blog/2026/side-navigation.png" alt="AntennaPod with side navigation, next to AntennaPod with bottom navigation" loading="lazy" style="max-width:75%; " class="rounded mt-2 w-100 d-block mx-auto img-popup" /></p>
+
+<h2 id="why-did-you-introduce-bottom-navigation-in-the-first-place">Why did you introduce bottom navigation in the first place?</h2>
+
+<p>We didn’t introduce it overnight - it’s been under discussion since 2020. Back in the day, smartphone screens started to get larger. When holding the phone in one hand, it was no longer possible to reach key screens like Subscriptions or Queue.</p>
+
+<p>We got a request to keep the top items in the side navigation accessible… and not just that: <a href="https://forum.antennapod.org/t/add-spacer-on-top-of-the-hamburger-menu-for-easier-access/127">a user suggested to add a spacer at the top of the menu</a>. We had already tried, and found it ugly and a waste of screen real estate. Least worst alternative? Bottom navigation.</p>
+
+<h2 id="you-only-made-this-change-to-avoid-some-padding">You only made this change to avoid some padding?!</h2>
+
+<p>That user request kicked things off. But there were a few other reasons that made us consider it:</p>
+
+<ul>
+  <li>It makes it easier to find your way around. No more need to first swipe or tap to open a menu to open your desired screen. (In user testing, people overlooked the side navigation and got stuck figuring out how to even get to the other screens. Both the <a href="https://antennapod.org/blog/2023/05/introducing-the-home-screen">Home screen</a> we introduced in 2023 and bottom navigation let you jump to screens like without opening the side navigation.)</li>
+  <li>It makes the app easier to use if you enabled <a href="https://www.androidcentral.com/how-to-android-navigation-gestures#:~:text=If%20you%20don%27t%20get%20the%20gesture%20just%20right%2C%20you%20end%20up%20going%20back%20instead%20of%20opening%20the%20menu">Gesture navigation</a> in Android. No more accidental jumping back to a previous screen when you want to open the menu.</li>
+  <li>It shows you at a glance how many episodes you have in your inbox. No more opening the side menu in order to see how far you’re behind on new content.</li>
+</ul>
+
+<h2 id="why-did-you-change-to-something-thats-objectively-uglier">Why did you change to something that’s objectively uglier?</h2>
+
+<p>As the saying goes: <a href="https://en.wiktionary.org/wiki/there%27s_no_accounting_for_taste#Translations">there’s no accounting for taste</a>. <a href="https://github.com/AntennaPod/AntennaPod/issues/4376">Several</a> <a href="https://forum.antennapod.org/t/the-case-against-bottomnavigation/4061">rounds</a> of <a href="https://forum.antennapod.org/t/brainstorming-bottom-navigation-for-bigger-screens/774">brainstorming</a> took place since the first request to refine the idea. And user feedback was followed up (<a href="https://forum.antennapod.org/t/bottom-navigation-feedback/6277">1</a>, <a href="https://forum.antennapod.org/t/bottom-navigation-enhancements-improvements/5720">2</a>, <a href="https://forum.antennapod.org/t/bottom-navigation-feedback-2/8147">3</a>, <a href="https://forum.antennapod.org/t/side-navigation/9361">4</a>).</p>
+
+<p>Also: we didn’t want our UI to stay behind and look outdated compared to the rest. Bottom navigation isn’t new at all: Google added it to its <a href="https://m3.material.io/components/navigation-bar/overview">Material Design</a> guidelines back in 2016, and many apps have adopted it since. Mozilla’s Firefox for Android, for example, moved its address bar to the bottom of the screen in August 2020 (also to make it reachable with one hand on big phones).</p>
+
+<p>So we’re actually late to the party. Google has since gone a step further: in 2025 it deprecated traditional side navigation.</p>
+
+<h2 id="cant-you-keep-both-side-and-bottom-navigation">Can’t you keep both side and bottom navigation?</h2>
+
+<p>Technically, anything is possible. But each part of the app requires maintenance. If we keep side navigation that’s double work, because we’re effectively maintaining two navigation styles at the same time.</p>
+
+<p>We’d need to remember to edit side navigation code if we tweak the bottom menu, for example when addressing a request to enable changing the order of menu items. We’d need to check if side navigation still works after changing something seemingly unrelated, for example when introducing filters on the subscriptions screen.</p>
+
+<p>It’s not just hypothetical: we recently had to apply a duct-tape fix to avoid app content showing behind the Android navigation buttons (on phones that still have those instead of gesture navigation) because of side navigation (<a href="https://github.com/AntennaPod/AntennaPod/issues/8156">#8156</a>).</p>
+
+<p>And the thing is, we only have a small core team with three volunteers: 1 developer, 1 project support/functional analyst and 1 translations coordinator. We work on AntennaPod in our free time, and there’s a lot to do: from keeping up with Google’s requirements and fixing bugs to improving user experience and addressing feature requests of your fellow users (and there’s <em><a href="https://github.com/AntennaPod/AntennaPod/issues">a lot</a></em>). Any minute spent on sidebar navigation can’t be spent on the rest.</p>
+
+<p>Plus, we maintain this open source app for fun, not for profit. Maintaining duplicate functionality is not fun.</p>
+
+<h2 id="am-i-the-only-one-to-hate-this">Am I the only one to hate this?</h2>
+
+<p>Pretty much, yes. Most users have already been moved over and accepted it gracefully (or silently jumped ship).</p>
+
+<p>We first introduced bottom navigation, behind a setting, in December 2024 in version 3.6 (<a href="https://github.com/AntennaPod/AntennaPod/issues/7176">#7176</a>). Since then, we enabled it in stages for different groups:</p>
+
+<ol>
+  <li>Beta 3 of version 3.7 (February 2025) enabled it for all beta users (<a href="https://github.com/AntennaPod/AntennaPod/issues/7663">#7663</a>)</li>
+  <li>Version 3.8 (April 2025) made it the default for new users (<a href="https://github.com/AntennaPod/AntennaPod/issues/7727">#7727</a>)</li>
+  <li>Version 3.11 (January 2026) enabled it for users who never touched the setting (<a href="https://github.com/AntennaPod/AntennaPod/issues/8158">#8158</a>)</li>
+  <li>Now, in version 3.13 (November 2026) we’ve enabled it for all existing users, even those who had disabled bottom navigation at some point (<a href="https://github.com/AntennaPod/AntennaPod/issues/8808">#8808</a>)</li>
+</ol>
+
+<p>If you’re reading this, you’re probably in that last group. So far we’ve counted about a dozen folks who complained to us via Google Play reviews and our forum. Compare that to the reactions when version 3.11 switched most existing users over: lots of <a href="https://social.coop/@Eliot_L/115897075003610427">positive</a> feedback on Mastodon and in reviews, with people noting that AntennaPod finally looked modern.</p>
+
+<h2 id="how-can-i-now-get-to-the-subscriptions-list-quickly">How can I now get to the subscriptions list quickly?!</h2>
+<p>We’ve got a few options for you:</p>
+
+<ul>
+  <li>Go to <code class="language-plaintext highlighter-rouge">Settings</code> » <code class="language-plaintext highlighter-rouge">User interface</code> and set <code class="language-plaintext highlighter-rouge">Default page</code> to <code class="language-plaintext highlighter-rouge">Subscriptions</code>. Now your list is just a few back taps or swipes away: it’ll show before the app exits.</li>
+  <li>Give bottom navigation a try and put the Subscriptions screen at the center of it. Just tap the three dots and then <code class="language-plaintext highlighter-rouge">Customize navigation</code> to adjust it to your liking.</li>
+  <li>Prefer the compact look of the side menu? On the Subscriptions screen, open the menu at the top, go to <code class="language-plaintext highlighter-rouge">Number of columns</code> and choose <code class="language-plaintext highlighter-rouge">List</code> to show your subscriptions as a list instead of a grid.</li>
+</ul>
+
+<h2 id="for-real-how-do-i-turn-this-off">For real, how do I turn this off?</h2>
+<p>Go to <code class="language-plaintext highlighter-rouge">Settings</code> » <code class="language-plaintext highlighter-rouge">User interface</code> and switch off <code class="language-plaintext highlighter-rouge">Bottom navigation</code>.</p>
+
+<p>But, honestly: just try it out for a week or two. Believe us when we say you’ll get used to it in two weeks. We had the same.</p>
+
+<p>And just so you know: the next step will be to remove the side navigation completely, as <a href="https://fosstodon.org/@joeress@mastodon.social/117651773091051996">affected users are notified in the app</a>. If you still absolutely want side navigation, you should turn off automatic app updates in your app store. We don’t know exactly when that’ll happen, so you can still update manually until then. Just make sure to read the release notes in Google Play or F-Droid before you update.</p>
+
+<p>AntennaPod does not depend on a central server and we only increase the minimum Android version if really needed, so your app will continue working for a long, long time.</p>
+
+<h2 id="where-can-i-tell-you-how-stupid-this-is">Where can I tell you how stupid this is?</h2>
+<p>We welcome all feedback. Preferably constructive improvement suggestions that make bottom navigation acceptable for you. Others have already suggested making the stacked bottom navigation and mini-player feel less bulky, and requested more sorting options on the subscriptions screen. <a href="https://forum.antennapod.org/t/side-navigation/9361">Feel free to chip in on our forum</a>.</p>
+
+<p>We’ll definitely look into those suggestions. So even if it’s not for you today, it may well be worth another try later.</p>
+
+            ]]></description>
+            <pubDate>Sun, 29 Nov 2026 23:15:00 +0000</pubDate>
+            <media:content medium="image" url="https://antennapod.org/assets/images/blog/2026/side-navigation.png" />
+        </item>
+        
+        
+        
+        <item>
             <title>Giving back upstream</title>
             <link>https://antennapod.org/blog/2026/06/weblate</link>
             <guid isPermaLink="false">13c80ecb-7020-46da-a9c1-50862a2cf57a</guid>
