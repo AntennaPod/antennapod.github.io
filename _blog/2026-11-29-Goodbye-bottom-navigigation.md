@@ -5,7 +5,7 @@ date: "2026-11-29 20:00:00"
 image: "2026/goodbye-side-navigation.png"
 author: keunes
 layout: blog
-category: Project update
+category: release
 guid: 30d40ae9-4447-45ac-a14e-2824c96a2688
 ---
 
@@ -42,7 +42,7 @@ Technically, anything is possible. But each part of the app requires maintenance
 
 We'd need to remember to edit side navigation code if we tweak the bottom menu, for example when addressing a request to enable changing the order of menu items. We'd need to check if side navigation still works after changing something seemingly unrelated, for example when introducing filters on the subscriptions screen.
 
-It's not just hypothetical: we recently had to apply a duct-tape fix to avoid app content showing behind the Android navigation buttons (on phones that still have those instead of gesture navigation) because of side navigation ([#8156](https://github.com/AntennaPod/AntennaPod/pull/8156)).
+It's not just hypothetical: we recently had to apply a duct-tape fix to avoid app content showing behind the Android navigation buttons (on phones that still have those instead of gesture navigation) because of side navigation (#8156).
 
 And the thing is, we only have a small core team with three volunteers: 1 developer, 1 project support/functional analyst and 1 translations coordinator. We work on AntennaPod in our free time, and there's a lot to do: from keeping up with Google's requirements and fixing bugs to improving user experience and addressing feature requests of your fellow users (and there's _[a lot](https://github.com/AntennaPod/AntennaPod/issues)_). Any minute spent on sidebar navigation can't be spent on the rest.
 
@@ -52,12 +52,12 @@ Plus, we maintain this open source app for fun, not for profit. Maintaining dupl
 
 Pretty much, yes. Most users have already been moved over and accepted it gracefully (or silently jumped ship).
 
-We first introduced bottom navigation, behind a setting, in December 2024 in version 3.6 ([#7176](https://github.com/AntennaPod/AntennaPod/pull/7176)). Since then, we enabled it in stages for different groups:
+We first introduced bottom navigation, behind a setting, in December 2024 in version 3.6 (#7176). Since then, we enabled it in stages for different groups:
 
-1. Beta 3 of version 3.7 (February 2025) enabled it for all beta users ([#7663](https://github.com/AntennaPod/AntennaPod/pull/7663))
-2. Version 3.8 (April 2025) made it the default for new users ([#7727](https://github.com/AntennaPod/AntennaPod/pull/7727))
-3. Version 3.11 (January 2026) enabled it for users who never touched the setting ([#8158](https://github.com/AntennaPod/AntennaPod/pull/8158))
-4. Now, in version 3.13 (November 2026) we've enabled it for all existing users, even those who had disabled bottom navigation at some point ([#8808](https://github.com/AntennaPod/AntennaPod/pull/8808))
+1. Beta 3 of version 3.7 (February 2025) enabled it for all beta users (#7663)
+2. Version 3.8 (April 2025) made it the default for new users (#7727)
+3. Version 3.11 (January 2026) enabled it for users who never touched the setting (#8158)
+4. Now, in version 3.13 (November 2026) we've enabled it for all existing users, even those who had disabled bottom navigation at some point (#8808)
 
 If you're reading this, you're probably in that last group. So far we've counted about a dozen folks who complained to us via Google Play reviews and our forum. Compare that to the reactions when version 3.11 switched most existing users over: lots of [positive](https://social.coop/@Eliot_L/115897075003610427) feedback on Mastodon and in reviews, with people noting that AntennaPod finally looked modern.
 
