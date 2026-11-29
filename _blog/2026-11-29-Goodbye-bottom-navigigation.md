@@ -1,7 +1,7 @@
 ---
 title: "Goodbye side navigation (or, Why we're not changing things just for the sake of it)"
 excerpt: This week we launched AntennaPod 3.13 with a big change; bottom navigation enabled for everyone.
-date: "2026-11-29 20:00:00"
+date: "2026-11-29 23:15:00"
 image: "2026/side-navigation.png"
 author: keunes
 layout: blog
