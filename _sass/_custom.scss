@@ -609,6 +609,22 @@ blockquote {
   }
 }
 
+.post-content .lead {
+  font-size: inherit;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+
+  &::before {
+    content: "";
+    display: inline-block;
+    width: 0.6em;
+    height: 0.6em;
+    margin-right: 0.5em;
+    background-color: var(--bs-link-color);
+    vertical-align: 0.05em;
+  }
+}
+
 .post-content + .row, .post-content p + .row {
   margin-top: 1.5rem;
 }
