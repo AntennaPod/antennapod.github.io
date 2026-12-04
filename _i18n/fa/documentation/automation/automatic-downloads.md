@@ -2,13 +2,13 @@
 
 ## چگونگی بارگیری خودکار
 
-When AntennaPod refreshes a podcast and finds new episodes, it places them in your `Inbox`. If automatic download is enabled for that podcast, AntennaPod downloads the episode in the background, adds it to the queue, and removes it from the inbox.
+وقتی آنتناپاد پادپخشی را تازه‌سازی می‌کند و قسمت‌های جدید پیدا می‌کند در `صندوق ورودی`تان می‌گذاردش. اگر بارگیری خودکار برای آن پادپخش به کار افتاده باشد آنتناپاد قسمت را در پس‌زمینه بار می‌گیرد، به صف می‌افزایدش و از صندوق ورودی بش می‌دارد.
 
 بارگیری خودکار را می‌توان به یکی از دو روش فعال کرد:
 
-1. **Global switch**: go to `Settings` » `Downloads` and enable `Automatic download`. This will turn on automatic download for all subscriptions, but you can also exclude specific ones on the settings screen of each subscription.
+1. ****کلید سراسری**: رفتن به `تنظیمات` » `بارگیری‌ها` بروید و به کار انداختن `بارگیری خودکار` بارگیری خودکار را برای همهٔ اشتراک‌ها روشن می‌کند. می‌توانید اشتراک‌های خاصی را در صفحه تنظیمات هر اشتراک مستثنی کنید.
 
-1. **Per-podcast switch**: open the podcast, tap the settings icon (⚙️) and enable `Include in auto downloads`. If you want to enable automatic downloads for several podcasts at once, you can use multi-select on the subscriptions screen.
+1. **کلید هر پادپخش**: پادپخش را باز کنید، روی نماد تنظیمات (⚙️) بزنید و `گنجاندن در بارگیری خودکار` را فعال کنید. اگر می‌خواهید بارگیری خودکار را برای چند پادپخش همزمان فعال کنید، از انتخاب چندگانه در صفحه اشتراک‌ها استفاده کنید.
 
 
 In `Settings` » `Downloads` » `Mobile updates`, you can also configure to only perform automatic downloads when on WiFi. Most importantly, you can specify a limit for the maximum number of episodes to download before automatic downloads stop. The default limit is 50 episodes. In `Settings` » `Downloads` » `Automatic deletion`, you can find related settings to automatically delete episodes after playing them or when automatic download needs more space. In the per-podcast settings, under `Episode filter` you can also set a minimum episode length as well as keywords to in- or exclude episodes in automatic downloads.
