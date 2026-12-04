@@ -31,6 +31,7 @@ generic:
     share-eml: Partager par e-mail
     logo: Logo d'AntennaPod
     theme-menu: Changer de thème
+    skip-to-content: Passer jusqu'au contenu principal
   eml-share:
     subject: Je voulais que tu vois ça
     body: Lis cet article
@@ -39,6 +40,8 @@ generic:
     title: Partager sur Mastodon
     cancel: Annuler
     share: Partager
+    description: Saisissez l’URL de votre instance Mastodon pour partager cette 
+      publication.
   learn: En savoir plus
   contribute: Contribuer
   home: Accueil
@@ -52,6 +55,8 @@ generic:
   theme:
     light: Clair
     dark: Sombre
+    auto: Auto
+  subscribe-in: S’abonner dans AntennaPod
 month:
   Jan: Jan
   Feb: Fév
@@ -111,6 +116,10 @@ blog:
   next-post: Suivant
   categories:
     all: Tous
+    community: Communauté
+    tutorial: Tutoriel
+    project: Mise à jour projet
+  related-posts: Posts correspondants
 readtime:
   plural: min de lecture
   singular: min de lecture
@@ -334,6 +343,8 @@ documentation:
       title: Mise à jour des podcasts
     tasker:
       title: Intégration avec d'autres applications
+    automatic-downloads:
+      title: Téléchargements automatiques
   podcasters-hosters:
     update-feed-urls:
       title: Mise à jour des liens URL
@@ -359,6 +370,8 @@ documentation:
   search:
     placeholder: Rechercher dans la documentation
     no-results: Désolé, rien n'a été trouvé
+    hint: Utilisez touches fléchées pour naviguer, Entrée = sélectionner, Esc = 
+      fermer
   subscriptions:
     title: Abonnements
     intro: Ci-dessous, vous trouverez des questions fréquemment posées 
@@ -400,6 +413,12 @@ events:
       ajoutez-la dans votre application d'agenda pour ajouter tous nos appels et
       réunions. Sinon, utilisez le fichier ICS pour ajouter uniquement cet 
       évènement.
+    recurring-events: Événements récurrents
+    upcoming-events: Événements à venir
+    past-events: Événements passés
+    subscribe-event: Copier URL d’événement
+    subscribe-all: Copier l’URL pour tous événements
+    subscribe-ics: Copier l’URL d’événement (ICS)
   links:
     add-calendar: Ajouter au calendrier
     more-information: Plus d'informations
@@ -417,7 +436,30 @@ not-installed:
     directement.
 media-kit:
   title: Kit Média
+  description: Actifs officiels de la marque AntennaPod pour la presse et les 
+    médias.
+  logo-section: Logos
+  logo-description: Notre logo dans divers formats et couleurs pour différents 
+    milieux.
+  colors-section: Couleurs marque
+  colors-description: Notre palette de couleurs officielle.
+  screenshots-section: Captures d'écran
+  screenshots-description: Captures d’écran de l’app pour la presse et la 
+    promotion.
+  guidelines-section: Consignes d'utilisation
+  guidelines-description: Veuillez suivre ces directives lors de l’utilisation 
+    des actifs de notre marque.
+  download-all: Télécharger toutes ressources
+  primary: Primaire
+  secondary: Secondaire
+  accent: Accent
 contributors:
   title: Contributeurs
 contributions-graph:
   past-year: 12 derniers mois
+  title: Activité de développement
+  description: Engagements par semaine au cours de l’année écoulée
+  join-cta: Rejoindre développement
+  loading: Chargement activité …
+  error: Impossible charger données d’activité
+  past-month: Mois écoulé
