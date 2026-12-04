@@ -1,0 +1,79 @@
+---
+layout: internal
+title: Podcast episode
+excerpt: Open a shared episode in AntennaPod.
+---
+
+<div class="container-fluid">
+  <div class="container">
+    <div class="row justify-content-md-center">
+      <div class="col col-xl-6">
+        <article class="post-content">
+          <h2 id="episodeTitle" class="mb-3">Podcast episode</h2>
+
+          <p id="episodeDate" class="text-muted"></p>
+
+          <div class="card mb-4">
+            <div class="card-body">
+              <p class="mb-2"><strong>Podcast feed</strong></p>
+              <span id="feedUrl">Loading episode information…</span>
+            </div>
+          </div>
+
+          <p id="episodeStatus" role="status">
+            Open this link on an Android device with AntennaPod installed to go to the episode.
+          </p>
+
+          <p class="d-flex flex-wrap gap-2">
+            <a id="openInApp" class="btn btn-primary" href="#">Open in AntennaPod</a>
+            <a class="btn btn-outline-secondary" href="/download">Get AntennaPod</a>
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (() => {
+    const params = new URLSearchParams(window.location.search);
+    const title = params.get("eTitle");
+    const dateValue = params.get("eDate");
+    const feedUrl = params.get("url");
+
+    const titleElement = document.getElementById("episodeTitle");
+    const dateElement = document.getElementById("episodeDate");
+    const feedElement = document.getElementById("feedUrl");
+    const openLink = document.getElementById("openInApp");
+    const statusElement = document.getElementById("episodeStatus");
+
+    if (title) {
+      titleElement.textContent = title;
+      document.title = title + " - AntennaPod";
+    }
+
+    if (dateValue) {
+      const date = new Date(Number(dateValue));
+      if (!Number.isNaN(date.getTime())) {
+        dateElement.textContent = date.toLocaleString();
+      }
+    }
+
+    if (!feedUrl) {
+      feedElement.textContent = "No podcast feed URL was provided.";
+      openLink.hidden = true;
+      statusElement.textContent = "This episode link is incomplete. Please ask the sender for a new link.";
+      return;
+    }
+
+    // Display untrusted query parameters as text, never as HTML.
+    feedElement.textContent = feedUrl;
+
+    // Keep the original URL (including the episode metadata) so Android App Links
+    // can route it to AntennaPod when the app is installed.
+    openLink.href = window.location.href;
+    openLink.addEventListener("click", () => {
+      statusElement.textContent = "Trying to open AntennaPod…";
+    });
+  })();
+</script>
