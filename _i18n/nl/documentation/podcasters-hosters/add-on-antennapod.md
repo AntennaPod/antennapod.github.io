@@ -33,6 +33,6 @@ loc="/assets/images/documentation" file="open-in-ap2.png" max-width="400px" %}
 
 On the other hand, users who don't have AntennaPod installed will see a page with instructions to download the app or to subscribe to your podcast manually, as in this [example page](/deeplink/subscribe?url=https://antennapod.org/rss.xml&title=Blog+Posts).
 
-# Branding
+# Merkopbouw
 
 Heb je ons logo nodig? Deze vind je in onze [branding repository](https://github.com/AntennaPod/branding).
