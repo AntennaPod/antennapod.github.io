@@ -69,11 +69,12 @@ excerpt: Open a shared episode in AntennaPod.
     // Display untrusted query parameters as text, never as HTML.
     feedElement.textContent = feedUrl;
 
-    // Keep the original URL (including the episode metadata) so Android App Links
-    // can route it to AntennaPod when the app is installed.
-    openLink.href = window.location.href;
-    openLink.addEventListener("click", () => {
+    // Use the same custom URI scheme as the subscribe page. The Android app
+    // recognizes this scheme and keeps the episode metadata in the deep link.
+    openLink.addEventListener("click", (event) => {
+      event.preventDefault();
       statusElement.textContent = "Trying to open AntennaPod…";
+      window.open("antennapod-subscribe://" + window.location.href.replace(/^https?:\/\//i, ""));
     });
   })();
 </script>
