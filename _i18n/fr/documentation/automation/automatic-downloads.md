@@ -17,7 +17,7 @@ Dans `Préférences` » `Téléchargements` » `Mises à jour mobile`, vous pouv
 
 Si le téléchargement automatique est activé, mais que les épisodes ne sont pas téléchargés, vérifie les éléments suivants :
 
-1. Est-ce que le `Téléchargement automatique` est activé pour le podcast en question ?
+1. Est-ce que le `Inclure dans le téléchargement automatique` est activé pour le podcast concerné ?
 
 1. Êtes-vous connecté en Wifi (ou les restrictions au Wifi sont-elles désactivées) ?
 

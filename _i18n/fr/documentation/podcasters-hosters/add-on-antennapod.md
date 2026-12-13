@@ -1,4 +1,4 @@
-Voulez-vous que votre réseau ou votre public puisse facilement ajouter votre (vos) podcast(s) à AntennaPod ? Il vous suffit d'inclure un lien tel que celui présenté ci-dessous sur votre site web ou à l'endroit de votre choix. Veillez à remplacer `xyz` par l'URL de votre flux RSS et `abc` par le titre de votre podcast.
+Voulez-vous que votre réseau ou votre public puisse facilement ajouter votre (vos) podcast(s) à AntennaPod ? Il suffit d’ajouter un lien comme celui présenté ci-dessous sur votre site web ou bien où vous le souhaitez. Assurez-vous de bien remplacer `xyz` par l'URL de votre flux RSS et `abc` par le titre de votre podcast. Notez que si l’URL ou le titre contient des caractères spéciaux, par exemple `&`, ils doivent être [codés dans l’URL](https://en.wikipedia.org/wiki/Percent-encoding).
 
 `https://antennapod.org/deeplink/subscribe?url=xyz&title=abc`
 

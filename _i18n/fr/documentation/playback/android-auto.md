@@ -8,7 +8,7 @@ Aucune autre étape n'est nécessaire pour utiliser AntennaPod dans votre voitur
 
 Si vous avez téléchargé AntennaPod depuis F-Droid, d'autres étapes sont nécessaires.
 
-- Ouvrez les paramètres d'Android Auto.
+- Ouvrez les paramètres d'Android Auto sur votre téléphone.
 
 - Activez les `paramètres de développement` en appuyant 10 fois sur le numéro de version.
 
