@@ -4,7 +4,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-01-03 20:59+0200\n"
 "PO-Revision-Date: 2026-12-13 09:27+0000\n"
-"Last-Translator: Jérémy <halfonx@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: tokipulan <rmlrnd@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/antennapod/"
 "website/documentation/fr/>\n"
 "Language: fr\n"
@@ -109,11 +109,10 @@ msgstr ""
 
 #: _i18n/en/documentation/automation/automatic-downloads.md:block 9 (ordered
 #: list)
-#, fuzzy
 msgid "Is `Include in auto downloads` enabled on the specific podcast?"
 msgstr ""
-"Est-ce que le `Téléchargement automatique` est activé pour le podcast en "
-"question ?"
+"Est-ce que le `Inclure dans le téléchargement automatique` est activé pour "
+"le podcast concerné ?"
 
 #: _i18n/en/documentation/automation/automatic-downloads.md:block 9 (ordered
 #: list)
@@ -1446,7 +1445,6 @@ msgstr ""
 "façons de le faire."
 
 #: _i18n/en/documentation/general/episode-deletion.md:block 2 (paragraph)
-#, fuzzy
 msgid ""
 "Firstly, you can of course manually delete episodes. When viewing the queue "
 "or a specific podcast, you can long-press an episode and tap `Delete`. When "
@@ -1457,13 +1455,15 @@ msgid ""
 "downloads. Use the `Downloads` screen if you want to see all downloads."
 msgstr ""
 "Tout d'abord, vous pouvez bien sûr supprimer manuellement vos épisodes. "
-"Lorsque vous consultez vos épisodes, vous pouvez appuyer longuement sur un "
-"épisode et choisir `Supprimer`. Lorsque vous consultez l'onglet Terminé dans "
-"l'écran des Téléchargements, vous pouvez aussi simplement utiliser l'icône "
-"de la poubelle. Si vous le souhaitez, AntennaPod peut automatiquement "
-"supprimer un épisode de la file d'attente s'il est supprimé. Vous pouvez "
-"trouver cette option sous `Parmètres` → `Stockage` → `Supprimer retire de la "
-"liste de lecture`."
+"Lorsque vous consultez la liste de lecture ou un podcast en particulier, "
+"vous pouvez appuyer longuement sur un épisode et choisir `Supprimer`. "
+"Lorsque vous consultez l'écran des `Téléchargements`, vous pouvez aussi "
+"simplement appuyer sur l'icône de la poubelle. Si vous le souhaitez, "
+"AntennaPod peut automatiquement retirer l’épisode de la liste de lecture "
+"s'il est supprimé. Vous pouvez trouver cette option sous `Parmètres` » "
+"`Téléchargements` → `Supprimer retire de la liste de lecture`. Gardez en "
+"tête que l'écran `Liste de lecture` ne montre pas tous les téléchargements. "
+"Utilisez l’écran `Téléchargements` pour voir tous les téléchargements."
 
 #: _i18n/en/documentation/general/episode-deletion.md:block 3 (paragraph)
 msgid ""
@@ -1481,7 +1481,6 @@ msgstr ""
 "[Suppression automatique](/documentation/automation/deletion)."
 
 #: _i18n/en/documentation/general/external-storage.md:block 1 (paragraph)
-#, fuzzy
 msgid ""
 "You can set AntennaPod to download episodes to your SD card instead of the "
 "internal memory. This ensures that you have more space for episodes. To "
@@ -1489,9 +1488,10 @@ msgid ""
 "folder`."
 msgstr ""
 "Vous pouvez configurer AntennaPod pour télécharger les épisodes sur votre "
-"carte sd au lieu de la mémoire interne. Cela vous permet de disposer de plus "
-"d'espace pour les épisodes. Pour sélectionner la carte de stockage, allez "
-"dans `Préférences` » `Téléchargement` » `Choisir le répertoire`."
+"carte SD plutôt que dans la mémoire interne. Vous pouvez ainsi disposer de "
+"plus d'espace pour les épisodes. Pour sélectionner la carte de stockage, "
+"allez dans `Préférences` » `Téléchargement` » `Choisir le répertoire des "
+"données`."
 
 #: _i18n/en/documentation/general/external-storage.md:block 2 (header)
 msgid "Troubleshooting"
@@ -2162,7 +2162,6 @@ msgid "Select the device that you created on the server"
 msgstr "Sélectionnez le périphérique que vous avez créé sur le serveur"
 
 #: _i18n/en/documentation/general/synchronization.md:block 20 (paragraph)
-#, fuzzy
 msgid ""
 "**NOTE:** Did you create a device while setting up synchronisation in "
 "AntennaPod, rather than creating a device in advance on the website? Then be "
@@ -2172,14 +2171,15 @@ msgid ""
 "[open issue for gpodder.net](https://github.com/gpodder/mygpo/issues/388) "
 "that requests to change the behavior."
 msgstr ""
-"**Note :** Vous avez créé un appareil lors du paramétrage de la "
-"synchronisation dans AntennaPod, au lieu de créer un appareil en avance sur "
-"le site Web ? Dans ce cas, assurez-vous d'appuyer sur le bouton `Forcer la "
-"synchronisation` pour téléverser l'état de lecture de tous les épisodes que "
-"vous avez écoutés précédemment. Si vous ne le faites pas, seuls les podcasts "
-"qui ont été ajoutés **après** avoir connecté les appareils sont "
-"synchronisés. Il existe une [demande de correction](https://github.com/"
-"gpodder/mygpo/issues/388) qui demande de modifier ce comportement."
+"**REMARQUE :** Vous avez créé un appareil lors du paramétrage de la "
+"synchronisation dans AntennaPod, plutôt que de créer un appareil à l’avance "
+"sur le site web ? Dans ce cas, assurez-vous d'appuyer sur le bouton `Forcer "
+"la synchronisation` pour téléverser l'état de lecture de tous les épisodes "
+"que vous avez écoutés précédemment. Si vous ne le faites pas, seuls les "
+"podcasts qui ont été ajoutés **après** avoir connecté les appareils sont "
+"synchronisés. Il existe une [demande de correction pour gpodder.net](https://"
+"github.com/gpodder/mygpo/issues/388) qui demande à ce que ce comportement "
+"soit modifié."
 
 #: _i18n/en/documentation/getting-started.md:block 1 (paragraph)
 msgid ""
@@ -2566,9 +2566,8 @@ msgstr ""
 "nécessaires."
 
 #: _i18n/en/documentation/playback/android-auto.md:block 6 (unordered list)
-#, fuzzy
 msgid "Open the Android Auto settings on your phone."
-msgstr "Ouvrez les paramètres d'Android Auto."
+msgstr "Ouvrez les paramètres d'Android Auto sur votre téléphone."
 
 #: _i18n/en/documentation/playback/android-auto.md:block 6 (unordered list)
 msgid "Enable `Developer settings` by pressing the version number 10 times."
@@ -2763,7 +2762,6 @@ msgstr "Aller à 0-90% de la vidéo"
 
 #: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 1
 #: (paragraph)
-#, fuzzy
 msgid ""
 "Would you like to make it easy for your network or audience to add your "
 "podcast(s) in AntennaPod? Simply include a link like the one below on your "
@@ -2773,10 +2771,12 @@ msgid ""
 "[URL encoded](https://en.wikipedia.org/wiki/Percent-encoding)."
 msgstr ""
 "Voulez-vous que votre réseau ou votre public puisse facilement ajouter votre "
-"(vos) podcast(s) à AntennaPod ? Il vous suffit d'inclure un lien tel que "
-"celui présenté ci-dessous sur votre site web ou à l'endroit de votre choix. "
-"Veillez à remplacer `xyz` par l'URL de votre flux RSS et `abc` par le titre "
-"de votre podcast."
+"(vos) podcast(s) à AntennaPod ? Il suffit d’ajouter un lien comme celui "
+"présenté ci-dessous sur votre site web ou bien où vous le souhaitez. Assurez-"
+"vous de bien remplacer `xyz` par l'URL de votre flux RSS et `abc` par le "
+"titre de votre podcast. Notez que si l’URL ou le titre contient des "
+"caractères spéciaux, par exemple `&`, ils doivent être [codés dans l’URL]"
+"(https://en.wikipedia.org/wiki/Percent-encoding)."
 
 #: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 2
 #: (paragraph)
