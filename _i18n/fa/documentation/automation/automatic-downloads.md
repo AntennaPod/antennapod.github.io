@@ -11,17 +11,17 @@
 1. **کلید هر پادپخش**: پادپخش را باز کنید، روی نماد تنظیمات (⚙️) بزنید و `گنجاندن در بارگیری خودکار` را فعال کنید. اگر می‌خواهید بارگیری خودکار را برای چند پادپخش همزمان فعال کنید، از انتخاب چندگانه در صفحه اشتراک‌ها استفاده کنید.
 
 
-In `Settings` » `Downloads` » `Mobile updates`, you can also configure to only perform automatic downloads when on WiFi. Most importantly, you can specify a limit for the maximum number of episodes to download before automatic downloads stop. The default limit is 50 episodes. In `Settings` » `Downloads` » `Automatic deletion`, you can find related settings to automatically delete episodes after playing them or when automatic download needs more space. In the per-podcast settings, under `Episode filter` you can also set a minimum episode length as well as keywords to in- or exclude episodes in automatic downloads.
+در `تنظیمات` » `بارگیری‌ها` » `به‌روزرسانی‌های همراه` می‌توانید مشخص کنید که بارگیری خودکار فقط روی وای‌فای انجام شود. مهم‌تر از همه، می‌توانید حداکثر تعداد قسمت‌هایی که قبل از توقف بارگیری خودکار دریافت می‌شوند را تعیین کنید. حد پیش‌فرض ۵۰ قسمت است. در `تنظیمات` » `بارگیری‌ها` » `پاک کردن خودکار` تنظیمات مرتبط برای پاک کردن خودکار قسمت‌ها پس از پخش یا زمانی که بارگیری خودکار به فضای بیشتری نیاز دارد را پیدا می‌کنید. در تنظیمات هر پادپخش، زیر `پالایش قسمت` هم می‌توانید حداقل طول قسمت و واژه‌های کلیدی برای گنجاندن یا پاک‌کردن قسمت‌ها از بارگیری خودکار را تنظیم کنید.
 
 ## چرا بارگیری نمی‌شود؟
 
 اگر بارگیری خودکار فعال است اما قسمت‌ها بارگیری نمی‌شوند، این فهرست بررسی را دنبال کنید:
 
-1. Is `Include in auto downloads` enabled on the specific podcast?
+1. آیا `گنجاندن در بارگیری خودکار` روی پادپخش خاص فعال است؟
 
 1. آیا روی وای‌فای هستید (یا محدودیت فقط وای‌فای غیرفعال است)؟
 
-1. Has the episode download limit been reached? Check how many episodes are currently downloaded (on the `Downloads` screen, not just the ones in the queue) and compare it to the limit in `Settings` » `Downloads` » `Automatic download`.
+1. آیا حد بارگیری قسمت‌ها رسیده است؟ بررسی کنید چند قسمت اکنون بارگیری شده (در صفحه `بارگیری‌ها`، نه فقط موارد در صف) و آن را با حد در `تنظیمات` » `بارگیری‌ها` » `بارگیری خودکار` مقایسه کنید.
 
-1. Are the episodes of the podcast added to the inbox? Only episodes in the inbox are eligible for automatic download, so if you set the `New episodes action` to anything other than `Add to inbox`, nothing gets downloaded. Note that automatic download moves the episodes from the inbox to the queue once downloaded, so they still end up in your queue.
+1. آیا قسمت‌های پادپخش به صندوق ورودی اضافه شده‌اند؟ فقط قسمت‌های موجود در صندوق ورودی واجد شرایط بارگیری خودکار هستند. پس اگر کنش `قسمت‌های جدید` را روی چیزی غیر از `افزودن به صندوق ورودی` تنظیم کرده باشید، هیچ چیزی بارگیری نمی‌شود. توجه کنید که بارگیری خودکار پس از بارگیری، قسمت‌ها را از صندوق ورودی به صف منتقل می‌کند، بنابراین در نهایت در صف شما قرار می‌گیرند.
 

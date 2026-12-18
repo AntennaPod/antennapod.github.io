@@ -1,8 +1,8 @@
-You can sort your queue using different sorting criteria: `Episode title`, `Podcast title`, `Duration`, `Date`, `Random` and `Smart shuffle`. As most of them are self-explanatory, this page focuses specifically on `Podcast title` and `Smart shuffle`.
+می‌توانید صف خود را با معیارهای مختلف مرتب کنید: `عنوان قسمت`، `عنوان پادپخش`، `مدت`، `تاریخ`، `تصادفی` و `ترتیب هوشمند`. چون عنوان بیشتر این گزینه‌ها واضح هستند، این صفحه عمدتاً روی `عنوان پادپخش` و `ترتیب هوشمند` تمرکز دارد.
 
 # عنوان پادپخش
 
-This criterion sorts episodes in your queue according to the title of the podcast they belong to. Note that episodes from the same podcast are sorted according to your previous sort order: therefore, if you would like episodes from the same podcast to be sorted together and chronologically, you would need to first sort by `Date` and then sort by `Podcast title`.
+این معیار قسمت‌های صف را بر اساس عنوان پادپخشی که به آن تعلق دارند مرتب می‌کند. توجه کنید که قسمت‌های یک پادپخش بر اساس ترتیب مرتب‌سازی قبلی شما مرتب می‌شوند. بنابراین اگر می‌خواهید قسمت‌های یک پادپخش هم کنار هم باشند و هم به‌ترتیب زمانی قرار بگیرند، ابتدا بر اساس `تاریخ` و سپس بر اساس `عنوان پادپخش` مرتب کنید.
 
 # بُر زدن هوشمند
 

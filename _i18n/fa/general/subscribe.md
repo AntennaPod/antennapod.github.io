@@ -2,4 +2,4 @@
 
 <button id="subscribeButton" class="btn btn-primary">{% t generic.subscribe-in %}</button>
 
-Do you use another podcast app or does your web browser not support opening AntennaPod directly? You can find the RSS address of the podcast in the box below. To subscribe, paste the address into AntennaPod's search box or into your other podcast app.
+آیا از برنامه پادپخش دیگری استفاده می‌کنید یا مرورگر وب شما از بازکردن مستقیم AntennaPod پشتیبانی نمی کند؟ نشانی RSS پادپخش را می‌توانید در کادر زیر پیدا کنید. برای هم‌رسانی، نشانی را در کادر جستجوی AntennaPod یا در دیگر برنامه پادپخش خود جای‌گذاری کنید.
