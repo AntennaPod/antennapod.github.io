@@ -2,6 +2,7 @@
 layout: internal
 title: generic.episode-details
 excerpt: generic.episode-subtitle
+sitemap: false
 ---
 
 <div class="container-fluid">
@@ -38,7 +39,8 @@ excerpt: generic.episode-subtitle
   const episodeTitle = document.getElementById("episodeTitle");
   const podcastTitle = document.getElementById("podcastTitle");
   const mediaPlayer = document.getElementById("mediaPlayer");
-  if (!urlParams.has("url")) {
+  const feedUrl = urlParams.get("url");
+  if (!feedUrl) {
     urlTextBox.textContent = "Error: URL not provided";
     openButton.disabled = true;
     openButton.textContent += " (error)";
@@ -63,9 +65,9 @@ excerpt: generic.episode-subtitle
       document.getElementById("mediaContainer").classList.remove("d-none");
     }
 
-    urlTextBox.textContent = urlParams.get("url");
+    urlTextBox.textContent = feedUrl;
     openButton.onclick = () => {
-      window.open("antennapod-subscribe://antennapod.org/deeplink/episode" + window.location.search);
+      window.open("antennapod-subscribe://episode" + window.location.search);
     };
   }
 </script>
