@@ -1,7 +1,7 @@
 ---
 layout: internal
-title: Podcast episode
-excerpt: Open a shared episode in AntennaPod.
+title: generic.episode-details
+excerpt: generic.episode-subtitle
 ---
 
 <div class="container-fluid">
@@ -9,25 +9,22 @@ excerpt: Open a shared episode in AntennaPod.
     <div class="row justify-content-md-center">
       <div class="col col-xl-6">
         <article class="post-content">
-          <h2 id="episodeTitle" class="mb-3">Podcast episode</h2>
-
-          <p id="episodeDate" class="text-muted"></p>
-
-          <div class="card mb-4">
+          <div class="mb-4">
+            <h2 id="episodeTitle" class="mb-0">{% t generic.episode-details %}</h2>
+            <p id="podcastTitle" class="text-muted mb-0 d-none"></p>
+          </div>
+          <audio id="mediaPlayer" class="d-block w-100 mb-4 d-none" controls preload="none"></audio>
+          {% tf general/episode.md %}
+          <div class="card">
             <div class="card-body">
-              <p class="mb-2"><strong>Podcast feed</strong></p>
-              <span id="feedUrl">Loading episode information…</span>
+              <div class="d-flex">
+                <i class="fa-solid fa-rss me-3 mt-1"></i><span id="urlTextBox" class="text-break">Error: JavaScript not available</span>
+              </div>
+              <div id="mediaContainer" class="d-flex mt-3 d-none">
+                <i class="fa-solid fa-file-audio me-3 mt-1"></i><a id="mediaLink" class="text-break" href="#"></a>
+              </div>
             </div>
           </div>
-
-          <p id="episodeStatus" role="status">
-            Open this link on an Android device with AntennaPod installed to go to the episode.
-          </p>
-
-          <p class="d-flex flex-wrap gap-2">
-            <a id="openInApp" class="btn btn-primary" href="#">Open in AntennaPod</a>
-            <a class="btn btn-outline-secondary" href="/download">Get AntennaPod</a>
-          </p>
         </article>
       </div>
     </div>
@@ -35,46 +32,40 @@ excerpt: Open a shared episode in AntennaPod.
 </div>
 
 <script>
-  (() => {
-    const params = new URLSearchParams(window.location.search);
-    const title = params.get("eTitle");
-    const dateValue = params.get("eDate");
-    const feedUrl = params.get("url");
-
-    const titleElement = document.getElementById("episodeTitle");
-    const dateElement = document.getElementById("episodeDate");
-    const feedElement = document.getElementById("feedUrl");
-    const openLink = document.getElementById("openInApp");
-    const statusElement = document.getElementById("episodeStatus");
-
-    if (title) {
-      titleElement.textContent = title;
-      document.title = title + " - AntennaPod";
+  const urlParams = new URLSearchParams(window.location.search.substring(1));
+  const urlTextBox = document.getElementById("urlTextBox");
+  const openButton = document.getElementById("openButton");
+  const episodeTitle = document.getElementById("episodeTitle");
+  const podcastTitle = document.getElementById("podcastTitle");
+  const mediaPlayer = document.getElementById("mediaPlayer");
+  if (!urlParams.has("url")) {
+    urlTextBox.textContent = "Error: URL not provided";
+    openButton.disabled = true;
+    openButton.textContent += " (error)";
+  } else {
+    if (urlParams.has("eTitle")) {
+      episodeTitle.textContent = urlParams.get("eTitle");
+    }
+    if (urlParams.has("title")) {
+      podcastTitle.textContent = urlParams.get("title");
+      podcastTitle.classList.remove("d-none");
     }
 
-    if (dateValue) {
-      const date = new Date(Number(dateValue));
-      if (!Number.isNaN(date.getTime())) {
-        dateElement.textContent = date.toLocaleString();
-      }
+    const media = urlParams.get("eMedia");
+    if (media && /^https?:\/\//i.test(media)) {
+      const position = Math.floor(Number(urlParams.get("eTime")));
+      const src = position > 0 && !media.includes("#") ? media + "#t=" + position : media;
+      mediaPlayer.src = src;
+      mediaPlayer.classList.remove("d-none");
+      const mediaLink = document.getElementById("mediaLink");
+      mediaLink.textContent = media;
+      mediaLink.href = src;
+      document.getElementById("mediaContainer").classList.remove("d-none");
     }
 
-    if (!feedUrl) {
-      feedElement.textContent = "No podcast feed URL was provided.";
-      openLink.hidden = true;
-      statusElement.textContent = "This episode link is incomplete. Please ask the sender for a new link.";
-      return;
-    }
-
-    // Display untrusted query parameters as text, never as HTML.
-    feedElement.textContent = feedUrl;
-
-    // Use the same custom URI scheme as the subscribe page. The Android app
-    // recognizes this scheme and keeps the episode metadata in the deep link.
-    openLink.addEventListener("click", (event) => {
-      event.preventDefault();
-      statusElement.textContent = "Trying to open AntennaPod…";
-      window.open("antennapod-subscribe://" + window.location.href.replace(/^https?:\/\//i, ""));
-    });
-  })();
+    urlTextBox.textContent = urlParams.get("url");
+    openButton.onclick = () => {
+      window.open("antennapod-subscribe://antennapod.org/deeplink/episode" + window.location.search);
+    };
+  }
 </script>
