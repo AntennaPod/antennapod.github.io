@@ -1,0 +1,73 @@
+---
+layout: internal
+title: generic.episode-details
+excerpt: generic.episode-subtitle
+sitemap: false
+---
+
+<div class="container-fluid">
+  <div class="container">
+    <div class="row justify-content-md-center">
+      <div class="col col-xl-6">
+        <article class="post-content">
+          <div class="mb-4">
+            <h2 id="episodeTitle" class="mb-0">{% t generic.episode-details %}</h2>
+            <p id="podcastTitle" class="text-muted mb-0 d-none"></p>
+          </div>
+          <audio id="mediaPlayer" class="d-block w-100 mb-4 d-none" controls preload="none"></audio>
+          {% tf general/episode.md %}
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex">
+                <i class="fa-solid fa-rss me-3 mt-1"></i><span id="urlTextBox" class="text-break">Error: JavaScript not available</span>
+              </div>
+              <div id="mediaContainer" class="d-flex mt-3 d-none">
+                <i class="fa-solid fa-file-audio me-3 mt-1"></i><a id="mediaLink" class="text-break" href="#"></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const urlParams = new URLSearchParams(window.location.search.substring(1));
+  const urlTextBox = document.getElementById("urlTextBox");
+  const openButton = document.getElementById("openButton");
+  const episodeTitle = document.getElementById("episodeTitle");
+  const podcastTitle = document.getElementById("podcastTitle");
+  const mediaPlayer = document.getElementById("mediaPlayer");
+  const feedUrl = urlParams.get("url");
+  if (!feedUrl) {
+    urlTextBox.textContent = "Error: URL not provided";
+    openButton.disabled = true;
+    openButton.textContent += " (error)";
+  } else {
+    if (urlParams.has("eTitle")) {
+      episodeTitle.textContent = urlParams.get("eTitle");
+    }
+    if (urlParams.has("title")) {
+      podcastTitle.textContent = urlParams.get("title");
+      podcastTitle.classList.remove("d-none");
+    }
+
+    const media = urlParams.get("eMedia");
+    if (media && /^https?:\/\//i.test(media)) {
+      const position = Math.floor(Number(urlParams.get("eTime")));
+      const src = position > 0 && !media.includes("#") ? media + "#t=" + position : media;
+      mediaPlayer.src = src;
+      mediaPlayer.classList.remove("d-none");
+      const mediaLink = document.getElementById("mediaLink");
+      mediaLink.textContent = media;
+      mediaLink.href = src;
+      document.getElementById("mediaContainer").classList.remove("d-none");
+    }
+
+    urlTextBox.textContent = feedUrl;
+    openButton.onclick = () => {
+      window.open("antennapod-subscribe://episode" + window.location.search);
+    };
+  }
+</script>
