@@ -12,7 +12,7 @@ jobs:
       - run: sudo apt-get install ruby-full build-essential zlib1g-dev git
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4.8'
+          ruby-version: '3.4'
       - run: gem install bundler jekyll --no-document
       - run: bundle install
       - run: bundle exec jekyll build
@@ -20,7 +20,7 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2.7.0
         with:
-          args: --verbose --max-concurrency 1 --retry-wait-time 30 './_site/**/*.html'
+          args: --verbose --max-concurrency 1 --retry-wait-time 30 --root-dir '${{ github.workspace }}/_site' --fallback-extensions html './_site/**/*.html'
       - name: Create Issue From File
         if: failure()
         uses: peter-evans/create-issue-from-file@v6
