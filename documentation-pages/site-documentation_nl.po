@@ -80,13 +80,13 @@ msgstr ""
 "dat automatische downloads alleen uitgevoerd worden als je verbonden bent "
 "met WiFi. Het allerbelangrijkste is dat je een limiet voor het maximale "
 "aantal afleveringen om te downloaden kan aangeven voordat de automatische "
-"downloads stoppen. De standaardlimiet is 50 afleveringen. In `Instellingen` "
-"» `Downloads` » `Automatisch verwijderen`, kan je gerelateerde instellingen "
-"vinden om automatisch afleveringen te verwijderen nadat je ze hebt "
-"geluisterd of als automatisch downloaden meer opslag nodig heeft. In de "
-"instellingen per podcast onder `Aflevering filter` kan je ook een minimum "
-"afleveringsduur en trefwoorden om afleveringen toe te voegen aan of uit te "
-"sluiten van automatische downloads."
+"downloads stoppen. De standaardlimiet is 50 afleveringen. In "
+"`Instellingen` » `Downloads` » `Automatisch verwijderen`, kan je "
+"gerelateerde instellingen vinden om automatisch afleveringen te verwijderen "
+"nadat je ze hebt geluisterd of als automatisch downloaden meer opslag nodig "
+"heeft. In de instellingen per podcast onder `Aflevering filter` kan je ook "
+"een minimum afleveringsduur en trefwoorden om afleveringen toe te voegen aan "
+"of uit te sluiten van automatische downloads."
 
 #: _i18n/en/documentation/automation/automatic-downloads.md:block 7 (header)
 msgid "Why isn't it downloading?"
@@ -1216,19 +1216,19 @@ msgstr ""
 "onderaan de pagina. Of ga naar [deze url](https://play.google.com/apps/"
 "testing/de.danoeh.antennapod)."
 
-#: _i18n/en/documentation/general/beta.md:block 9 (paragraph)
-msgid "Become a beta tester - confirmation window in Google Play"
-msgstr "Word een bètatester - bevestigingsvenster in Google Play"
+#: _i18n/en/documentation/general/beta.md:block 10 (paragraph)
+msgid "loc=\"/assets/images/documentation\" file=\"project-beta.png\" %}"
+msgstr ""
 
-#: _i18n/en/documentation/general/beta.md:block 13 (header)
+#: _i18n/en/documentation/general/beta.md:block 12 (header)
 msgid "F-Droid"
 msgstr "F-Droid"
 
-#: _i18n/en/documentation/general/beta.md:block 14 (paragraph)
+#: _i18n/en/documentation/general/beta.md:block 13 (paragraph)
 msgid "We do not currently offer beta versions on the F-Droid store."
 msgstr "We bieden momenteel geen bètaversies aan in de F-Droid Store."
 
-#: _i18n/en/documentation/general/beta.md:block 15 (paragraph)
+#: _i18n/en/documentation/general/beta.md:block 14 (paragraph)
 msgid ""
 "This is because F-Droid [does not](https://gitlab.com/fdroid/fdroidserver/-/"
 "issues/161) automatically recognise beta versions. Adding beta releases to F-"
@@ -1726,11 +1726,11 @@ msgstr ""
 "Er zijn echter (open source) alternatieven, waar we je graag op willen "
 "wijzen:"
 
-#: _i18n/en/documentation/general/other-platforms.md:block 4 (table)
+#: _i18n/en/documentation/general/other-platforms.md:block 5 (table)
 msgid "App"
 msgstr "App"
 
-#: _i18n/en/documentation/general/other-platforms.md:block 6 (paragraph)
+#: _i18n/en/documentation/general/other-platforms.md:block 7 (paragraph)
 msgid ""
 "Do you have a recommendation of an open source podcast app for these "
 "platforms? [Let us know on the forum!](https://forum.antennapod.org)"
@@ -1938,15 +1938,19 @@ msgstr ""
 "dashboard te maken voor AntennaPod statistieken gebaseerd op database-"
 "exports, stuur ons dan alsjeblieft een berichtje op het forum.)"
 
-#: _i18n/en/documentation/general/synchronization.md:block 4 (paragraph)
-msgid "devices"
-msgstr "apparaten"
+#: _i18n/en/documentation/general/synchronization.md:block 5 (paragraph)
+msgid ""
+"loc=\"/assets/images/documentation\" file=\"gpodder-devices.png\" %} {% "
+"endcapture %}"
+msgstr ""
 
 #: _i18n/en/documentation/general/synchronization.md:block 9 (paragraph)
-msgid "synchronize"
-msgstr "synchroniseren"
+msgid ""
+"loc=\"/assets/images/documentation\" file=\"gpodder-synchronize.png\" %} {% "
+"endcapture %}"
+msgstr ""
 
-#: _i18n/en/documentation/general/synchronization.md:block 13 (paragraph)
+#: _i18n/en/documentation/general/synchronization.md:block 11 (paragraph)
 msgid ""
 "AntennaPod can synchronise your subscriptions and listening progress with "
 "other AntennaPod installations as well as other (desktop) apps. To set up "
@@ -1959,7 +1963,7 @@ msgstr ""
 "waarlangs je gegevens worden gedeeld met andere apparaten. Hiervoor bestaan "
 "verschillende opties:"
 
-#: _i18n/en/documentation/general/synchronization.md:block 14 (unordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 12 (unordered list)
 msgid ""
 "[gpodder.net](https://gpodder.net/) provides a free gPodder synchronization "
 "server that **anyone can sign up** for. Unfortunately, due to the popularity "
@@ -1971,44 +1975,44 @@ msgstr ""
 "populariteit van de dienst en de beperkte financiering is deze server helaas "
 "vaak overbelast, wat leidt tot fouten in AntennaPod."
 
-#: _i18n/en/documentation/general/synchronization.md:block 14 (unordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 12 (unordered list)
 msgid ""
 "More technically inclined users are strongly encouraged to **self-host a "
 "synchronization server**. A self-hosted server is more reliable and helps "
 "reduce the load on free, public services. There are several options:"
 msgstr ""
 
-#: _i18n/en/documentation/general/synchronization.md:block 14 (unordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 12 (unordered list)
 msgid ""
 "[Nextcloud](https://nextcloud.com/install/#instructions-server) with the "
 "[gPodder Sync app](https://apps.nextcloud.com/apps/gpoddersync) (PHP)"
 msgstr ""
 
-#: _i18n/en/documentation/general/synchronization.md:block 14 (unordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 12 (unordered list)
 msgid "[oPodSync](https://github.com/kd2org/opodsync) (PHP)"
 msgstr ""
 
-#: _i18n/en/documentation/general/synchronization.md:block 14 (unordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 12 (unordered list)
 msgid "[goPodder](https://github.com/cbrgm/gopodder) (Go)"
 msgstr ""
 
-#: _i18n/en/documentation/general/synchronization.md:block 14 (unordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 12 (unordered list)
 msgid "[podsync](https://github.com/bobrippling/podsync) (Rust)"
 msgstr ""
 
-#: _i18n/en/documentation/general/synchronization.md:block 14 (unordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 12 (unordered list)
 msgid "[malipod](https://github.com/eliassoares/malipod-selfhosted) (Python)"
 msgstr ""
 
-#: _i18n/en/documentation/general/synchronization.md:block 15 (paragraph)
+#: _i18n/en/documentation/general/synchronization.md:block 13 (paragraph)
 msgid "These are third-party projects not affiliated with AntennaPod."
 msgstr ""
 
-#: _i18n/en/documentation/general/synchronization.md:block 16 (header)
+#: _i18n/en/documentation/general/synchronization.md:block 14 (header)
 msgid "Enable synchronization via Nextcloud"
 msgstr "Activeer synchronisatie via Nextcloud"
 
-#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 15 (ordered list)
 msgid ""
 "If you have a Nextcloud account, install the gPodder Sync app or ask your "
 "server admin to do so"
@@ -2016,7 +2020,7 @@ msgstr ""
 "Als je een Nextcloud account hebt, installeer dan de gPodder Sync app of "
 "vraag je server admin om dit te doen"
 
-#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 15 (ordered list)
 msgid ""
 "Go to `Settings` » `Synchronization` in AntennaPod and tap `Choose "
 "synchronization provider`"
@@ -2024,12 +2028,12 @@ msgstr ""
 "Ga naar `Instellingen` » `Synchronisatie` in AntennaPod en tik op `Kies "
 "synchronisatieprovider`"
 
-#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 15 (ordered list)
 #, fuzzy
 msgid "Select `gPodder Sync`"
 msgstr "Kies 'gPodder'"
 
-#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 15 (ordered list)
 msgid ""
 "Enter the 'Server address' (the URL or IP address of the server) and tap "
 "`Proceed`"
@@ -2037,38 +2041,38 @@ msgstr ""
 "Vul het \"Serveradres\" in (de URL of het IP-adres van de server) en tik op "
 "`Verder `"
 
-#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 15 (ordered list)
 msgid "Log in on the browser window that opens and authorize AntennaPod"
 msgstr ""
 "Log in op het geopende browservenster en verleen AntennaPod toestemming"
 
-#: _i18n/en/documentation/general/synchronization.md:block 18 (header)
+#: _i18n/en/documentation/general/synchronization.md:block 16 (header)
 msgid "Enable synchronization via gPodder"
 msgstr "Activeer synchroniseren met gPodder"
 
-#: _i18n/en/documentation/general/synchronization.md:block 19 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
 msgid "Create an account on the server www.gpodder.net or on your own server"
 msgstr ""
 "Maak een account aan op de server www.gpodder.net of op een eigen server"
 
-#: _i18n/en/documentation/general/synchronization.md:block 19 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
 msgid "Select 'gPodder'"
 msgstr "Kies 'gPodder'"
 
-#: _i18n/en/documentation/general/synchronization.md:block 19 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
 msgid ""
 "Enter the 'Server address' (e.g. www.gpodder.net) and tap `Proceed to login`"
 msgstr "Vul het 'Serveradres' in (bijv. www.gpodder.net) en tik op `Verder `"
 
-#: _i18n/en/documentation/general/synchronization.md:block 19 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
 msgid "Enter the 'Username' and 'Password' and tap `Log in`"
 msgstr "Vul de 'Gebruikersnaam' en 'Wachtwoord' in en tik op `Log in`"
 
-#: _i18n/en/documentation/general/synchronization.md:block 19 (ordered list)
+#: _i18n/en/documentation/general/synchronization.md:block 17 (ordered list)
 msgid "Select the device that you created on the server"
 msgstr "Selecteer het apparaat dat je op de server hebt gemaakt"
 
-#: _i18n/en/documentation/general/synchronization.md:block 20 (paragraph)
+#: _i18n/en/documentation/general/synchronization.md:block 18 (paragraph)
 #, fuzzy
 msgid ""
 "**NOTE:** Did you create a device while setting up synchronisation in "
@@ -2541,11 +2545,13 @@ msgstr ""
 "Je opent het spelerscherm door de kleine speler te vergroten en op de "
 "Chromecast knop te duwen."
 
-#: _i18n/en/documentation/playback/chromecast.md:block 7 (paragraph)
-msgid "Cast button in AntennaPod"
-msgstr "Cast-knop in AntennaPod"
+#: _i18n/en/documentation/playback/chromecast.md:block 8 (paragraph)
+msgid ""
+"loc=\"/assets/images/documentation\" file=\"chromecast.png\" max-"
+"width=\"400px\" %}"
+msgstr ""
 
-#: _i18n/en/documentation/playback/chromecast.md:block 12 (paragraph)
+#: _i18n/en/documentation/playback/chromecast.md:block 11 (paragraph)
 msgid ""
 "Unfortunately, Google Chromecast support is not available in the F-Droid "
 "version because Chromecast is not open-source."
@@ -2699,17 +2705,21 @@ msgid ""
 "the screenshots below."
 msgstr ""
 
-#: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 10
+#: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 11
 #: (paragraph)
-msgid "Browser asking to open a link in AntennaPod"
+msgid ""
+"loc=\"/assets/images/documentation\" file=\"open-in-ap1.png\" max-"
+"width=\"400px\" %}"
 msgstr ""
 
 #: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 15
 #: (paragraph)
-msgid "The same link displayed in AntennaPod"
+msgid ""
+"loc=\"/assets/images/documentation\" file=\"open-in-ap2.png\" max-"
+"width=\"400px\" %}"
 msgstr ""
 
-#: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 19
+#: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 17
 #: (paragraph)
 msgid ""
 "On the other hand, users who don't have AntennaPod installed will see a page "
@@ -2718,12 +2728,12 @@ msgid ""
 "antennapod.org/rss.xml&title=Blog+Posts)."
 msgstr ""
 
-#: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 20
+#: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 18
 #: (header)
 msgid "Branding"
 msgstr "Merkopbouw"
 
-#: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 21
+#: _i18n/en/documentation/podcasters-hosters/add-on-antennapod.md:block 19
 #: (paragraph)
 #, fuzzy
 msgid ""
@@ -3051,6 +3061,18 @@ msgstr "Op het `tandwiel`-pictogram tikken om de instellingen te openen"
 #: (unordered list)
 msgid "Select the `Tags` setting"
 msgstr "De instelling `Labels` selecteren"
+
+#~ msgid "Become a beta tester - confirmation window in Google Play"
+#~ msgstr "Word een bètatester - bevestigingsvenster in Google Play"
+
+#~ msgid "devices"
+#~ msgstr "apparaten"
+
+#~ msgid "synchronize"
+#~ msgstr "synchroniseren"
+
+#~ msgid "Cast button in AntennaPod"
+#~ msgstr "Cast-knop in AntennaPod"
 
 #~ msgid ""
 #~ "More technically inclined users are strongly encouraged to **self-host a "
